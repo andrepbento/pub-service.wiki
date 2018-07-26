@@ -1,1 +1,1 @@
-Welcome to the pub-service wiki!
+Welcome to the Pub Service wiki!
